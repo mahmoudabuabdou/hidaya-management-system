@@ -1,0 +1,13 @@
+# Private configuration and data
+/config.php
+*.sql
+!/database/schema.sql
+*.sql.gz
+*.zip
+*.bak
+*.log
+.env
+.env.*
+/backups/
+/.vscode/
+Thumbs.db
